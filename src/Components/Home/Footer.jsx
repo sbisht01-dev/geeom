@@ -1,7 +1,9 @@
+'use client';
+
 // src/components/Footer.jsx
 
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import '../../CSS/Footer.css';
 import { ref, onValue } from "firebase/database";
 import { db } from "../../firebase"; // Adjust path to your firebase.js file
@@ -35,7 +37,7 @@ const Footer = () => {
         });
       }
     });
-    
+
     // Cleanup subscription on unmount
     return () => unsubscribe();
   }, []);
@@ -58,19 +60,19 @@ const Footer = () => {
         {/* --- Column 2: Quick Links --- */}
         <nav className="footer-column links" aria-label="Footer Quick Links">
           <h4 className="footer-heading-small">Quick Links</h4>
-          <Link to="/" className="footer-link">Home</Link>
-          <Link to="/services" className="footer-link">Services</Link>
-          <Link to="/about" className="footer-link">About Us</Link>
-          <Link to="/contact" className="footer-link">Contact</Link>
+          <Link href="/" className="footer-link">Home</Link>
+          <Link href="/services" className="footer-link">Services</Link>
+          <Link href="/about" className="footer-link">About Us</Link>
+          <Link href="/contact" className="footer-link">Contact</Link>
         </nav>
 
         {/* --- Column 3: Services --- */}
         <nav className="footer-column links" aria-label="Footer Service Links">
           <h4 className="footer-heading-small">Services</h4>
-          <Link to="/services/mutual-funds" className="footer-link">Mutual Funds</Link>
-          <Link to="/services/wealth-management" className="footer-link">Wealth Management</Link>
-          <Link to="/services/insurance" className="footer-link">Insurance</Link>
-          <Link to="/services/tax-planning" className="footer-link">Tax Planning</Link>
+          <Link href="/services/mutual-funds" className="footer-link">Mutual Funds</Link>
+          <Link href="/services/wealth-management" className="footer-link">Wealth Management</Link>
+          <Link href="/services/insurance" className="footer-link">Insurance</Link>
+          <Link href="/services/tax-planning" className="footer-link">Tax Planning</Link>
         </nav>
 
         {/* --- Column 4: Contact (DYNAMIC FROM FIREBASE) --- */}
@@ -108,9 +110,9 @@ const Footer = () => {
           </small>
         </div>
         <nav className="footer-policy-links" aria-label="Legal Links">
-          <Link to="/privacy-policy" className="footer-link-small">Privacy Policy</Link>
-          <Link to="/terms-of-service" className="footer-link-small">Terms of Service</Link>
-          <Link to="/disclaimer" className="footer-link-small">Disclaimer</Link>
+          <Link href="/privacy-policy" className="footer-link-small">Privacy Policy</Link>
+          <Link href="/terms-of-service" className="footer-link-small">Terms of Service</Link>
+          <Link href="/disclaimer" className="footer-link-small">Disclaimer</Link>
         </nav>
       </aside>
     </footer>

@@ -1,14 +1,13 @@
-import React, { useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import '../../CSS/ServicesSection.css'; 
+import Link from 'next/link';
+import '../../CSS/ServicesSection.css';
 
 // --- Icon Imports ---
-import MutualFundIcon from '../../assets/icons/mf.svg?react';
-import LifeInsuranceIcon from '../../assets/icons/lic.svg?react';
-import HealthInsuranceIcon from '../../assets/icons/retirement.svg?react';
-import PreIpoIcon from '../../assets/icons/analysis.svg?react'; 
-import WealthIcon from '../../assets/icons/estate.svg?react';   
-import TaxIcon from '../../assets/icons/tax.svg?react';         
+import MutualFundIcon from '../../assets/icons/mf.svg';
+import LifeInsuranceIcon from '../../assets/icons/lic.svg';
+import HealthInsuranceIcon from '../../assets/icons/retirement.svg';
+import PreIpoIcon from '../../assets/icons/analysis.svg';
+import WealthIcon from '../../assets/icons/estate.svg';
+import TaxIcon from '../../assets/icons/tax.svg';
 
 const servicesList = [
   {
@@ -44,33 +43,12 @@ const servicesList = [
 ];
 
 function Service_home() {
-  const location = useLocation();
-
-  // --- SEO Dynamic Meta Update ---
-  useEffect(() => {
-    // Only update metadata if we are on the Home or Services landing page
-    if (location.pathname === "/" || location.pathname === "/services") {
-      
-      // Update Tab Title
-      document.title = "Our Financial Services | Wealth & Tax Planning | GEEOM Securities";
-
-      // Update or Create Meta Description
-      let metaDesc = document.querySelector('meta[name="description"]');
-      if (!metaDesc) {
-          metaDesc = document.createElement('meta');
-          metaDesc.name = "description";
-          document.head.appendChild(metaDesc);
-      }
-      metaDesc.content = "Explore GEEOM Securities' range of financial solutions: Mutual Funds, Pre-IPO Unlisted Shares, Wealth Management, and Comprehensive Insurance Planning.";
-    }
-  }, [location.pathname]);
-
   return (
     /* SEO: itemScope defines this as a Financial Service provider to Google */
-    <section 
-      className="services-section" 
+    <section
+      className="services-section"
       aria-labelledby="services-title"
-      itemScope 
+      itemScope
       itemType="https://schema.org/FinancialService"
     >
       {/* Hidden brand identity for search crawlers */}
@@ -84,7 +62,7 @@ function Service_home() {
           Comprehensive <span itemProp="serviceType">Financial Solutions</span>
         </h2>
         <p className="services-subheading" itemProp="description">
-          We offer a full range of <strong>investment strategies</strong> and <strong>insurance planning</strong> 
+          We offer a full range of <strong>investment strategies</strong> and <strong>insurance planning</strong>
           designed to help you achieve your goals and secure your future.
         </p>
       </header>
@@ -96,11 +74,11 @@ function Service_home() {
 
           return (
             /* SEO: Using 'OfferCatalog' to tell bots these are specific products available for clients */
-            <article 
-              key={service.title} 
+            <article
+              key={service.title}
               className="service-card"
-              itemProp="hasOfferCatalog" 
-              itemScope 
+              itemProp="hasOfferCatalog"
+              itemScope
               itemType="https://schema.org/OfferCatalog"
             >
               <div className="card-icon-wrapper" aria-hidden="true">
@@ -122,9 +100,9 @@ function Service_home() {
 
       {/* --- View All Action --- */}
       <footer className="services-button-container">
-        <Link 
-          to="/services" 
-          className="services-view-all-btn" 
+        <Link
+          href="/services"
+          className="services-view-all-btn"
           aria-label="View all GEEOM Securities financial services"
           title="See our full investment and insurance catalog"
         >

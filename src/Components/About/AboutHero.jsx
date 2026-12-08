@@ -1,5 +1,4 @@
 // src/components/about/AboutHero.jsx
-import React from 'react';
 import '../../CSS/AboutHero.css';
 
 const AboutHero = () => {

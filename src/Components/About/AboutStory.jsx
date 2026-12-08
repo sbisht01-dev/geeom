@@ -1,11 +1,10 @@
 // src/components/about/AboutStory.jsx
-import React from 'react';
 import '../../CSS/AboutStory.css';
 import StoryImage from '../../assets/our-story-meeting.jpeg';
-import AssetsIcon from '../../assets/icons/assets-icon.svg?react';
-import ClientsIcon from '../../assets/icons/clients-icon.svg?react';
-import YearsIcon from '../../assets/icons/years-icon.svg?react';
-import RetentionIcon from '../../assets/icons/retention-icon.svg?react';
+import AssetsIcon from '../../assets/icons/assets-icon.svg';
+import ClientsIcon from '../../assets/icons/clients-icon.svg';
+import YearsIcon from '../../assets/icons/years-icon.svg';
+import RetentionIcon from '../../assets/icons/retention-icon.svg';
 
 
 const AboutStory = () => {
@@ -72,7 +71,7 @@ const AboutStory = () => {
                     {/* --- Left Column: Image --- */}
                     <div className="story-image-wrapper">
                         <img
-                            src={StoryImage}
+                            src={StoryImage.src}
                             alt="Team meeting discussing financial strategies"
                             className="story-img"
                         />

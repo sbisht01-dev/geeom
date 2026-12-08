@@ -1,7 +1,9 @@
+'use client';
+
 // src/components/ContactCTA.jsx
 
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import '../../CSS/Contact.css';
 
 // Firebase Imports
@@ -9,8 +11,8 @@ import { ref, onValue } from "firebase/database";
 import { db } from "../../firebase";
 
 // SVG Icons
-import PhoneIcon from '../../assets/icons/phone.svg?react';
-import EmailIcon from '../../assets/icons/email.svg?react';
+import PhoneIcon from '../../assets/icons/phone.svg';
+import EmailIcon from '../../assets/icons/email.svg';
 
 const ContactCTA = () => {
   // --- 1. State for Dynamic Contact Data ---
@@ -51,7 +53,7 @@ const ContactCTA = () => {
 
         {/* --- Buttons --- */}
         <nav className="cta-buttons" aria-label="CTA Actions">
-          <Link to="/schedule" className="cta-btn primary">
+          <Link href="/schedule" className="cta-btn primary">
             Schedule Consultation &rarr;
           </Link>
           {/* Dynamic Phone Link for the Button */}

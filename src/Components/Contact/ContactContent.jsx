@@ -1,5 +1,7 @@
+'use client';
+
 // src/components/contact/ContactContent.jsx
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { ref, onValue } from "firebase/database";
 import { db } from "../../firebase";
 import '../../CSS/ContactContent.css';

@@ -1,6 +1,5 @@
 // src/components/FinancialCalculators.jsx
 
-import React from 'react';
 import '../../CSS/FinancialCalculators.css'; // We can keep the same CSS file
 
 // Import only the SipCalculator component

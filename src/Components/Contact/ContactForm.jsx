@@ -1,4 +1,6 @@
-import React, { useState } from "react";
+'use client';
+
+import { useState } from 'react';
 // import '../../CSSContactContent.css'; // Ensure this points to your CSS file
 
 function ContactForm() {

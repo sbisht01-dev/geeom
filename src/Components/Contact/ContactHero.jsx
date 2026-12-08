@@ -1,5 +1,4 @@
 // src/components/contact/ContactHero.jsx
-import React from 'react';
 import '../../CSS/ContactHero.css';
 
 const ContactHero = () => {

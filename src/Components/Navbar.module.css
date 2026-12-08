@@ -1,0 +1,158 @@
+.nav {
+  box-sizing: border-box;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  padding: 10px 12%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  z-index: 101;
+}
+
+.styledLink {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #0d131a;
+}
+
+.title {
+  font-family: 'Anek Latin', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  z-index: 1001;
+  color: #0d131a;
+}
+
+.desktopMenu {
+  display: flex;
+  position: relative;
+  gap: 5px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .desktopMenu {
+    display: none;
+  }
+}
+
+.slidingIndicator {
+  position: absolute;
+  height: 100%;
+  top: 0;
+  background-color: #ffc72c;
+  border-radius: 50px;
+  z-index: 0;
+  transition:
+    left 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navLink {
+  position: relative;
+  z-index: 1;
+  font-family: 'Aileron', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  padding: 8px 20px;
+  transition: color 0.3s ease;
+  border-radius: 50px;
+  background-color: transparent;
+}
+
+.navLink:hover {
+  color: #0a0a0a;
+}
+
+.navLinkActive {
+  color: #0a0a0a !important;
+  font-weight: 600;
+}
+
+.hamburgerButton {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #0d131a;
+  z-index: 1001;
+}
+
+@media (min-width: 768px) {
+  .hamburgerButton {
+    display: none;
+  }
+}
+
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 250px;
+  height: 100vh;
+  background-color: #fff;
+  box-shadow: -4px 0 8px rgba(0, 0, 0, 0.1);
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease-in-out;
+  z-index: 999;
+  transform: translateX(100%);
+}
+
+.mobileMenuOpen {
+  transform: translateX(0);
+}
+
+@media (min-width: 768px) {
+  .mobileMenu {
+    display: none;
+  }
+}
+
+.mobileNavList {
+  list-style: none;
+  padding: 0 0 0 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileLink {
+  display: block;
+  font-family: 'Anek Latin', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0a0a0a;
+  text-decoration: none;
+  padding: 12px 15px;
+  margin-right: 20px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background-color 0.2s;
+}
+
+.mobileLink:hover {
+  background-color: #f8f8f8;
+}
+
+.mobileLinkActive {
+  background-color: #ffc72c;
+  color: #0a0a0a;
+}
+
+.mobileLinkActive:hover {
+  background-color: #ffc72c;
+}

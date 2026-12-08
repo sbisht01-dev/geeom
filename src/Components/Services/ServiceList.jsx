@@ -1,14 +1,12 @@
-import React, { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
 import '../../CSS/ServicesList.css';
 
 // --- Icon Imports ---
-import MutualFundIcon from '../../assets/icons/mf.svg?react';
-import LicIcon from '../../assets/icons/lic.svg?react'; 
-import RetirementIcon from '../../assets/icons/retirement.svg?react';
-import AnalysisIcon from '../../assets/icons/analysis.svg?react';    
-import EstateIcon from '../../assets/icons/estate.svg?react';        
-import TaxIcon from '../../assets/icons/tax.svg?react';
+import MutualFundIcon from '../../assets/icons/mf.svg';
+import LicIcon from '../../assets/icons/lic.svg'; 
+import RetirementIcon from '../../assets/icons/retirement.svg';
+import AnalysisIcon from '../../assets/icons/analysis.svg';    
+import EstateIcon from '../../assets/icons/estate.svg';        
+import TaxIcon from '../../assets/icons/tax.svg';
 
 const servicesData = [
   {
@@ -68,23 +66,6 @@ const servicesData = [
 ];
 
 function ServicesList() {
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    // 1. Set Page SEO
-    document.title = "Our Services | Mutual Funds, Pre-IPO & Wealth Management | GEEOM";
-    
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement('meta');
-      metaDesc.name = "description";
-      document.head.appendChild(metaDesc);
-    }
-    metaDesc.content = "Detailed financial services by GEEOM Securities: From Mutual Fund SIPs and Pre-IPO shares to strategic Tax Planning and Life Insurance.";
-    
-    window.scrollTo(0, 0);
-  }, [pathname]);
-
   return (
     /* SEO: itemScope identifies the page content as a collection of services */
     <main className="services-list-section" itemScope itemType="https://schema.org/Service">

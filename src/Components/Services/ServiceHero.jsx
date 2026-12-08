@@ -1,5 +1,4 @@
 // src/components/ServicesHero.jsx
-import React from 'react';
 import '../../CSS/ServicesHero.css';
 
 const ServicesHero = () => {

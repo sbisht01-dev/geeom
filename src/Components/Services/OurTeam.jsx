@@ -1,5 +1,7 @@
+'use client';
+
 // src/components/about/OurTeam.jsx
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { ref, onValue } from "firebase/database";
 import { db } from "../../firebase";
 import '../../CSS/OurTeam.css';

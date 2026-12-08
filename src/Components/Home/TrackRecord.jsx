@@ -1,13 +1,12 @@
 // src/components/TrackRecord.jsx
 
-import React from 'react';
 import '../../CSS/TrackRecord.css'; // Import the dedicated CSS file
 
 // --- 1. Import your new SVG icons ---
-import AssetsIcon from '../../assets/icons/assets-icon.svg?react';
-import ClientsIcon from '../../assets/icons/clients-icon.svg?react';
-import YearsIcon from '../../assets/icons/years-icon.svg?react';
-import RetentionIcon from '../../assets/icons/retention-icon.svg?react';
+import AssetsIcon from '../../assets/icons/assets-icon.svg';
+import ClientsIcon from '../../assets/icons/clients-icon.svg';
+import YearsIcon from '../../assets/icons/years-icon.svg';
+import RetentionIcon from '../../assets/icons/retention-icon.svg';
 
 // --- 2. Update the data array ---
 const statsData = [
